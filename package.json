@@ -1,0 +1,46 @@
+{
+  "name": "celpip-crs-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency IRCC Express Entry CELPIP-to-CLB-to-CRS score, Skill Transferability cliff, IELTS/PTE equivalency, and Paragon raw-score calculator.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "celpip-crs": "./bin/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "celpip",
+    "clb",
+    "crs",
+    "express-entry",
+    "ircc",
+    "canada-immigration",
+    "ielts-equivalency",
+    "pte-core"
+  ],
+  "author": "Nico",
+  "license": "MIT",
+  "homepage": "https://celsprint.com/celpip-score-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yzl415/celpip-crs-calculator.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
